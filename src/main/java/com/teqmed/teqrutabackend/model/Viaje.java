@@ -11,21 +11,24 @@ public class Viaje {
     private Long id;
 
     private String fecha;
+    private String tipoVehiculo;
     private double odometro;
     private double latitud;
     private double longitud;
     private int costoEstimado;
     private String climaRuta;
-    private String estado; // Ej: "PENDIENTE", "APROBADO"
+    private String estado;
 
     public Viaje() {}
 
-    // Getters y Setters
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 
     public String getFecha() { return fecha; }
     public void setFecha(String fecha) { this.fecha = fecha; }
+
+    public String getTipoVehiculo() { return tipoVehiculo; }
+    public void setTipoVehiculo(String tipoVehiculo) { this.tipoVehiculo = tipoVehiculo; }
 
     public double getOdometro() { return odometro; }
     public void setOdometro(double odometro) { this.odometro = odometro; }
